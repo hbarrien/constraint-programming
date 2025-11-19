@@ -1,4 +1,4 @@
-# Constraint-programming Solutions
+# Constraint-Programming Solutions
 
 ## macbook-domain-propagation-service
 
